@@ -2,153 +2,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="usJ8P7v5UvuNSYAfxw3QcBdQsVbEEmDKlutxjrEe3io" /><meta charset="UTF-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Teach Help Pakistan</title>
-
+<title>Teach Help Pakistan - Technology Tips & Guides</title>
+<meta name="description" content="Learn computer tips, mobile tips, internet guides and useful online technology tutorials at Teach Help Pakistan.">
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
+* { box-sizing: border-box; }
 body {
+  margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f7fc;
-  color: #202b40;
+  background: #f4f7fb;
+  color: #222;
+  line-height: 1.7;
 }
-
 header {
-  background: #10264a;
+  background: #123b70;
   color: white;
-  padding: 25px 8%;
+  text-align: center;
+  padding: 30px 15px;
 }
-
-header h1 {
-  font-size: 30px;
-}
-
-header p {
-  margin-top: 8px;
-  color: #cbd8ee;
-}
-
+header h1 { margin: 0; }
 nav {
-  background: #183963;
-  padding: 16px 8%;
+  background: #09294e;
+  text-align: center;
+  padding: 14px 5px;
 }
-
 nav a {
   color: white;
   text-decoration: none;
-  margin-right: 25px;
+  margin: 8px 12px;
   font-weight: bold;
 }
-
 .hero {
+  background: white;
   text-align: center;
-  padding: 75px 20px;
-  background: linear-gradient(135deg,#10264a,#2878c8);
-  color: white;
+  padding: 45px 15px;
 }
-
-.hero h2 {
-  font-size: 38px;
-  margin-bottom: 15px;
-}
-
-.hero p {
-  font-size: 17px;
-  margin-bottom: 25px;
-}
-
-.search {
-  padding: 14px;
-  width: 80%;
-  max-width: 400px;
-  border: none;
-  border-radius: 8px;
-  font-size: 16px;
-}
-
+.hero h2 { color: #123b70; }
 .container {
-  padding: 50px 8%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
 }
-
-.container h2 {
-  text-align: center;
-  margin-bottom: 30px;
-  color: #10264a;
-  font-size: 28px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
-}
-
 .card {
   background: white;
-  padding: 28px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px #00000010;
-  transition: 0.3s;
+  padding: 22px;
+  margin: 18px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #00000012;
 }
-
-.card:hover {
-  transform: translateY(-5px);
-}
-
-.card h3 {
-  color: #1764aa;
-  margin-bottom: 12px;
-}
-
-.card p {
-  line-height: 1.6;
-  color: #555;
-}
-
-.card a {
-  display: inline-block;
-  margin-top: 18px;
-  color: #1764aa;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.about {
-  background: white;
-  padding: 40px 8%;
-  text-align: center;
-  line-height: 1.8;
-}
-
+.card h3 { color: #123b70; }
+section { scroll-margin-top: 15px; }
 footer {
-  background: #10264a;
+  background: #09294e;
   color: white;
   text-align: center;
-  padding: 25px;
-  margin-top: 30px;
+  padding: 22px;
 }
-
-@media(max-width:600px) {
-  header h1 {
-    font-size: 24px;
-  }
-  nav a {
-    display: inline-block;
-    margin: 5px 10px 5px 0;
-  }
-  .hero h2 {
-    font-size: 29px;
-  }
-}
+footer a { color: white; margin: 8px; }
 </style>
 </head>
-
 <body>
 
 <header>
@@ -157,93 +70,80 @@ footer {
 </header>
 
 <nav>
-<a href="#">Home</a>
+<a href="#home">Home</a>
 <a href="#tutorials">Tutorials</a>
 <a href="#about">About Us</a>
-<a href="#contact">Contact</a>
+<a href="#contact">Contact Us</a>
+<a href="#privacy">Privacy Policy</a>
 </nav>
 
-<section class="hero">
+<section class="hero" id="home">
 <h2>Welcome to Teach Help Pakistan</h2>
-<p>Learn Useful Technology Tips, Tricks and Guides</p>
-<input class="search" id="search"
-placeholder="Search tutorials...">
+<p>Learn useful technology tips, tricks and guides.</p>
+<p>Explore computers, mobile phones, internet and online technology.</p>
 </section>
 
-<section class="container" id="tutorials">
-<h2>Our Latest Tutorials</h2>
+<main class="container">
 
-<div class="cards" id="cards">
+<section id="tutorials">
+<h2>Our Technology Tutorials</h2>
 
 <div class="card">
 <h3>Computer Tips</h3>
-<p>Learn useful computer tips and tricks for beginners.</p>
-<a href="#">Read More →</a>
+<p>Learn basic computer skills, Windows settings, keyboard shortcuts, file management and useful software guides.</p>
 </div>
 
 <div class="card">
 <h3>Mobile Tips</h3>
-<p>Discover helpful smartphone tips and settings.</p>
-<a href="#">Read More →</a>
+<p>Discover smartphone features, Android settings, useful mobile apps and tips for using your phone safely.</p>
 </div>
 
 <div class="card">
 <h3>Internet Guides</h3>
-<p>Learn how to use the internet safely and easily.</p>
-<a href="#">Read More →</a>
+<p>Learn about Wi-Fi, web browsers, internet safety, email and solutions to common internet problems.</p>
 </div>
 
 <div class="card">
-<h3>Online Learning</h3>
-<p>Explore useful websites and free learning resources.</p>
-<a href="#">Read More →</a>
+<h3>Online Technology</h3>
+<p>Explore Google tools, online learning platforms, website basics and useful digital services.</p>
 </div>
 
 <div class="card">
-<h3>Technology News</h3>
-<p>Discover new technology and digital updates.</p>
-<a href="#">Read More →</a>
-</div>
-
-<div class="card">
-<h3>How To Guides</h3>
-<p>Easy step-by-step guides to solve common problems.</p>
-<a href="#">Read More →</a>
-</div>
-
+<h3>Technology Safety</h3>
+<p>Learn how to create strong passwords, recognize suspicious links and protect your online accounts.</p>
 </div>
 </section>
 
-<section class="about" id="about">
+<section id="about" class="card">
 <h2>About Us</h2>
-<p>
-Teach Help Pakistan is a helpful platform where
-you can learn technology tips, computer guides,
-mobile tricks and useful online tutorials.
-Our goal is to make technology easy for everyone.
-</p>
+<p>Welcome to Teach Help Pakistan, an educational technology website.</p>
+<p>Our goal is to help readers understand computers, mobile phones, the internet and online technology through simple and useful guides.</p>
 </section>
 
-<footer id="contact">
-<h3>Teach Help Pakistan</h3>
-<p>Learn Technology | Improve Your Skills</p>
-<p>© 2026 Teach Help Pakistan. All Rights Reserved.</p>
+<section id="contact" class="card">
+<h2>Contact Us</h2>
+<p>Have a question or suggestion? We welcome your feedback.</p>
+<p>Please add your real contact email address here before publishing.</p>
+</section>
+
+<section id="privacy" class="card">
+<h2>Privacy Policy</h2>
+<p>Teach Help Pakistan respects the privacy of its visitors.</p>
+<p>Our website may use cookies and third-party services to improve the visitor experience. These services may collect information according to their own privacy policies.</p>
+<p>Visitors can manage cookies through their browser settings.</p>
+<p>We do not ask visitors to share sensitive personal information in comments or messages.</p>
+<p>This policy should be reviewed and updated to accurately describe the tools and services used on this website.</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Teach Help Pakistan. All rights reserved.</p>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact Us</a>
+<a href="#privacy">Privacy Policy</a>
 </footer>
-
-<script>
-const search = document.getElementById("search");
-const cards = document.querySelectorAll(".card");
-
-search.addEventListener("input", function() {
-  const value = this.value.toLowerCase();
-
-  cards.forEach(card => {
-    card.style.display =
-      card.innerText.toLowerCase().includes(value)
-      ? "block" : "none";
-  });
-});
-</script>
 
 </body>
 </html>
