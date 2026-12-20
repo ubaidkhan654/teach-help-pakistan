@@ -4,166 +4,239 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Teach Help Pakistan - Technology Tips & Guides</title>
-<meta name="description" content="Learn computer tips, mobile tips, internet guides and useful online technology tutorials at Teach Help Pakistan.">
+<title>Teach Help Pakistan | Urdu & English Technology Guides</title>
+<meta name="description" content="Learn computer tips, mobile tips, internet guides, online technology and online safety in Urdu and English.">
+
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #222;
-  line-height: 1.7;
-}
-header {
-  background: #123b70;
-  color: white;
-  text-align: center;
-  padding: 30px 15px;
-}
-header h1 { margin: 0; }
-nav {
-  background: #09294e;
-  text-align: center;
-  padding: 14px 5px;
-}
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 8px 12px;
-  font-weight: bold;
-}
-.hero {
-  background: white;
-  text-align: center;
-  padding: 45px 15px;
-}
-.hero h2 { color: #123b70; }
-.container {
-  max-width: 1000px;
-  margin: auto;
-  padding: 20px;
-}
-.card {
-  background: white;
-  padding: 22px;
-  margin: 18px 0;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px #00000012;
-}
-.card h3 { color: #123b70; }
-section { scroll-margin-top: 15px; }
-footer {
-  background: #09294e;
-  color: white;
-  text-align: center;
-  padding: 22px;
-}
-footer a { color: white; margin: 8px; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#263247;line-height:1.8}
+header{background:#102b50;color:white;text-align:center;padding:30px 12px}
+header h1{font-size:32px}
+nav{background:#087e8b;padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:6px 10px;display:inline-block}
+nav a:hover{color:#ffe08a}
+.hero{background:linear-gradient(120deg,#102b50,#087e8b);color:white;text-align:center;padding:45px 15px}
+.container{max-width:1100px;margin:auto;padding:25px 15px}
+.section-title{text-align:center;color:#087e8b;margin:25px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card,article{background:white;padding:22px;border-radius:12px;box-shadow:0 3px 12px #00000010;margin-bottom:18px}
+.card h3,article h3{color:#087e8b;margin-bottom:8px}
+.urdu{direction:rtl;text-align:right}
+a{color:#087e8b}
+.search-box{display:block;width:100%;max-width:500px;margin:20px auto;padding:13px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+footer{background:#102b50;color:white;text-align:center;padding:25px}
+footer a{color:#ffe08a;margin:5px}
 </style>
 </head>
+
 <body>
 
 <header>
 <h1>Teach Help Pakistan</h1>
 <p>Your Guide to Useful Technology Tips</p>
+<p class="urdu">ٹیکنالوجی سیکھنے کا آسان ذریعہ</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#tutorials">Tutorials</a>
-<a href="#about">About Us</a>
-<a href="#contact">Contact Us</a>
-<a href="#privacy">Privacy Policy</a>
+<a href="#home">Home / ہوم</a>
+<a href="#computer">Computer / کمپیوٹر</a>
+<a href="#mobile">Mobile / موبائل</a>
+<a href="#internet">Internet / انٹرنیٹ</a>
+<a href="#technology">Technology / ٹیکنالوجی</a>
+<a href="#safety">Safety / حفاظت</a>
+<a href="#about">About / تعارف</a>
+<a href="#contact">Contact / رابطہ</a>
 </nav>
 
-<section class="hero" id="home">
+<div class="hero" id="home">
 <h2>Welcome to Teach Help Pakistan</h2>
-<p>Learn useful technology tips, tricks and guides.</p>
-<p>Explore computers, mobile phones, internet and online technology.</p>
-</section>
+<p>Learn Computer, Mobile, Internet and Online Technology.</p>
+<p class="urdu">کمپیوٹر، موبائل اور انٹرنیٹ آسان اردو میں سیکھیں۔</p>
+</div>
 
 <main class="container">
 
-<section id="tutorials">
-<h2>Our Technology Tutorials</h2>
+<h2 class="section-title">Explore Our Guides / ہماری گائیڈز</h2>
 
+<input class="search-box" id="search" type="search" placeholder="Search / تلاش کریں">
+
+<div class="grid" id="guides">
 <div class="card">
-<h3>Computer Tips</h3>
-<p>Learn basic computer skills, Windows settings, keyboard shortcuts, file management and useful software guides.</p>
+<h3>Computer Tips / کمپیوٹر ٹپس</h3>
+<p>Learn computer basics and Windows tips.</p>
+<p class="urdu">کمپیوٹر اور ونڈوز استعمال کرنا سیکھیں۔</p>
+<a href="#computer">Read More / مزید پڑھیں</a>
 </div>
 
 <div class="card">
-<h3>Mobile Tips</h3>
-<p>Discover smartphone features, Android settings, useful mobile apps and tips for using your phone safely.</p>
+<h3>Mobile Tips / موبائل ٹپس</h3>
+<p>Discover smartphone features and useful apps.</p>
+<p class="urdu">موبائل کی سیٹنگز اور مفید ایپس جانیں۔</p>
+<a href="#mobile">Read More / مزید پڑھیں</a>
 </div>
 
 <div class="card">
-<h3>Internet Guides</h3>
-<p>Learn about Wi-Fi, web browsers, internet safety, email and solutions to common internet problems.</p>
+<h3>Internet Guides / انٹرنیٹ گائیڈز</h3>
+<p>Learn how to use the internet effectively.</p>
+<p class="urdu">انٹرنیٹ استعمال کرنے کے طریقے سیکھیں۔</p>
+<a href="#internet">Read More / مزید پڑھیں</a>
 </div>
 
 <div class="card">
-<h3>Online Technology</h3>
-<p>Explore Google tools, online learning platforms, website basics and useful digital services.</p>
+<h3>Online Technology / آن لائن ٹیکنالوجی</h3>
+<p>Explore websites and digital tools.</p>
+<p class="urdu">ویب سائٹس اور ڈیجیٹل ٹولز کے بارے میں جانیں۔</p>
+<a href="#technology">Read More / مزید پڑھیں</a>
 </div>
 
 <div class="card">
-<h3>Technology Safety</h3>
-<p>Learn how to create strong passwords, recognize suspicious links and protect your online accounts.</p>
+<h3>Online Safety / آن لائن حفاظت</h3>
+<p>Protect your accounts and personal information.</p>
+<p class="urdu">اپنے اکاؤنٹس اور ذاتی معلومات محفوظ رکھیں۔</p>
+<a href="#safety">Read More / مزید پڑھیں</a>
 </div>
+</div>
+
+<section id="computer">
+<h2 class="section-title">Computer Tips / کمپیوٹر ٹپس</h2>
+<article>
+<h3>1. Basic Computer Skills</h3>
+<p>Learn how to create folders, save files and use a keyboard.</p>
+<p class="urdu">فولڈر بنانا، فائل محفوظ کرنا اور کی بورڈ استعمال کرنا سیکھیں۔</p>
+</article>
+<article>
+<h3>2. Keep Your Computer Organized</h3>
+<p>Arrange your documents in folders and remove unnecessary files.</p>
+<p class="urdu">اپنی فائلوں کو فولڈرز میں ترتیب سے رکھیں۔</p>
+</article>
 </section>
 
-<section id="about" class="card">
-<h2>About Us</h2>
-<p>Welcome to Teach Help Pakistan, an educational technology website.</p>
-<p>Our goal is to help readers understand computers, mobile phones, the internet and online technology through simple and useful guides.</p>
+<section id="mobile">
+<h2 class="section-title">Mobile Tips / موبائل ٹپس</h2>
+<article>
+<h3>1. Save Your Phone Battery</h3>
+<p>Reduce screen brightness and turn off unused features.</p>
+<p class="urdu">اسکرین کی روشنی کم رکھیں اور غیر ضروری فیچرز بند کریں۔</p>
+</article>
+<article>
+<h3>2. Manage Phone Storage</h3>
+<p>Remove files you no longer need.</p>
+<p class="urdu">غیر ضروری فائلیں حذف کرکے اسٹوریج خالی کریں۔</p>
+</article>
+<article>
+<h3>3. Keep Apps Updated</h3>
+<p>Install updates from official app stores.</p>
+<p class="urdu">ایپس کو آفیشل ایپ اسٹور سے اپ ڈیٹ کریں۔</p>
+</article>
 </section>
 
-<section id="contact" class="card">
-<h2>Contact Us</h2>
-<p>Have a question or suggestion? We welcome your feedback.</p>
-<p>Please add your real contact email address here before publishing.</p>
+<section id="internet">
+<h2 class="section-title">Internet Guides / انٹرنیٹ گائیڈز</h2>
+<article>
+<h3>1. How to Use Google Search</h3>
+<p>Use clear keywords to find useful information online.</p>
+<p class="urdu">گوگل پر واضح الفاظ لکھ کر معلومات تلاش کریں۔</p>
+</article>
+<article>
+<h3>2. Understanding Websites</h3>
+<p>A website is a collection of pages opened through a browser.</p>
+<p class="urdu">ویب سائٹ مختلف ویب صفحات کا مجموعہ ہوتی ہے۔</p>
+</article>
 </section>
 
-<section id="privacy" class="card">
-<h2>Privacy Policy</h2>
-<p>Teach Help Pakistan respects the privacy of its visitors.</p>
-<p>Our website may use cookies and third-party services to improve the visitor experience. These services may collect information according to their own privacy policies.</p>
-<p>Visitors can manage cookies through their browser settings.</p>
-<p>We do not ask visitors to share sensitive personal information in comments or messages.</p>
-<p>This policy should be reviewed and updated to accurately describe the tools and services used on this website.</p>
+<section id="technology">
+<h2 class="section-title">Online Technology / آن لائن ٹیکنالوجی</h2>
+<article>
+<h3>1. Learn About Digital Tools</h3>
+<p>Digital tools help create documents and organize information.</p>
+<p class="urdu">ڈیجیٹل ٹولز سے دستاویزات بنائیں اور معلومات ترتیب دیں۔</p>
+</article>
+<article>
+<h3>2. Basic Website Skills</h3>
+<p>HTML creates webpage structure and CSS styles its appearance.</p>
+<p class="urdu">HTML ویب پیج کی ساخت اور CSS اس کا ڈیزائن بناتی ہے۔</p>
+</article>
+</section>
+
+<section id="safety">
+<h2 class="section-title">Online Safety / آن لائن حفاظت</h2>
+<article>
+<h3>1. Use Strong Passwords</h3>
+<p>Use unique passwords and never share them with strangers.</p>
+<p class="urdu">مضبوط پاس ورڈ استعمال کریں اور کسی اجنبی کو نہ بتائیں۔</p>
+</article>
+<article>
+<h3>2. Avoid Suspicious Links</h3>
+<p>Do not open unknown links or download files from untrusted websites.</p>
+<p class="urdu">نامعلوم لنکس نہ کھولیں اور غیر معتبر ویب سائٹس سے فائلیں ڈاؤن لوڈ نہ کریں۔</p>
+</article>
+<article>
+<h3>3. Protect Personal Information</h3>
+<p>Do not publicly share your address or private account details.</p>
+<p class="urdu">اپنا پتہ اور ذاتی اکاؤنٹ کی معلومات عوامی طور پر شیئر نہ کریں۔</p>
+</article>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us / ہمارے بارے میں</h2>
+<article>
+<p>Teach Help Pakistan is an educational technology website sharing useful guides in Urdu and English.</p>
+<p class="urdu">ٹیچ ہیلپ پاکستان ایک تعلیمی ویب سائٹ ہے جہاں اردو اور انگریزی میں ٹیکنالوجی کی مفید معلومات فراہم کی جاتی ہیں۔</p>
+</article>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us / رابطہ کریں</h2>
+<article>
+<p>For questions and suggestions, contact us at:</p>
+<p class="urdu">سوالات اور تجاویز کے لیے رابطہ کریں:</p>
+<p>YOUR-EMAIL@example.com</p>
+<p>Replace this sample with your real email address.</p>
+</article>
+</section>
+
+<section id="privacy">
+<h2 class="section-title">Privacy Policy / پرائیویسی پالیسی</h2>
+<article>
+<p>We respect visitor privacy. If advertising services are used, cookies and data practices must be explained according to the services actually used.</p>
+<p class="urdu">ہم وزٹرز کی پرائیویسی کا احترام کرتے ہیں۔ اشتہاری سروسز کے استعمال کی صورت میں کوکیز اور معلومات کے استعمال کی وضاحت ضروری ہے۔</p>
+</article>
+</section>
+
+<section id="disclaimer">
+<h2 class="section-title">Disclaimer / وضاحت</h2>
+<article>
+<p>Information on this website is provided for general educational purposes. Check official sources before important decisions.</p>
+<p class="urdu">اس ویب سائٹ کی معلومات عام تعلیمی مقصد کے لیے ہیں۔ اہم فیصلوں سے پہلے مستند ذرائع سے تصدیق کریں۔</p>
+</article>
 </section>
 
 </main>
 
 <footer>
-<p>© 2026 Teach Help Pakistan. All rights reserved.</p>
+<h3>Teach Help Pakistan</h3>
+<p>Your Guide to Useful Technology Tips</p>
+<p>
 <a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#contact">Contact Us</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
 <a href="#privacy">Privacy Policy</a>
+<a href="#disclaimer">Disclaimer</a>
+</p>
+<p>© 2026 Teach Help Pakistan</p>
 </footer>
 
-</body>
-</html>
-<section id="mobile-tips">
-  <h2>موبائل کی 5 مفید ٹپس</h2>
+<script>
+const search = document.getElementById("search");
+const cards = document.querySelectorAll("#guides .card");
 
-  <h3>1۔ موبائل کی بیٹری بچائیں</h3>
-  <p>اسکرین کی روشنی کم رکھیں اور غیر ضروری ایپس بند کریں۔</p>
+search.addEventListener("input", function() {
+const value = this.value.toLowerCase();
+cards.forEach(function(card) {
+card.style.display = card.innerText.toLowerCase().includes(value) ? "block" : "none";
+});
+});
+</script>
 
-  <h3>2۔ موبائل کی اسٹوریج خالی کریں</h3>
-  <p>غیر ضروری تصاویر اور فائلیں حذف کریں۔</p>
-
-  <h3>3۔ موبائل کو محفوظ رکھیں</h3>
-  <p>مضبوط پاس ورڈ استعمال کریں۔</p>
-
-  <h3>4۔ ایپس اپ ڈیٹ رکھیں</h3>
-  <p>اپنی ایپس کو باقاعدگی سے اپ ڈیٹ کریں۔</p>
-
-  <h3>5۔ وائی فائی احتیاط سے استعمال کریں</h3>
-  <p>نامعلوم وائی فائی نیٹ ورک پر ذاتی معلومات نہ دیں۔</p>
-</section>
 </body>
 </html>
